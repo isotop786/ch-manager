@@ -1,0 +1,9 @@
+#root {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.ant-layout-header {
+  line-height: 64px;
+}
