@@ -165,3 +165,4 @@ src/
 ## License
 
 MIT
+# ch-manager
